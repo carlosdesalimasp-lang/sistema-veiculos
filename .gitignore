@@ -1,0 +1,9 @@
+# Arquivos compilados Java
+*.class
+
+# Banco de dados SQLite
+*.db
+
+# Arquivos de sistema
+Thumbs.db
+.DS_Store
